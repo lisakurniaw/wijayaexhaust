@@ -1,14 +1,45 @@
 import React, { useState } from 'react';
+import { useLocation, Link, useNavigate } from 'react-router-dom';
 
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
+    const location = useLocation();
+    const navigate = useNavigate();
+
+    const isHome = location.pathname === '/';
+
+    const handleNav = (e, item) => {
+        e.preventDefault();
+        const targetId = item.toLowerCase();
+
+        if (isHome) {
+            const element = document.getElementById(targetId);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+            } else if (item === 'Home') {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        } else {
+            navigate(`/#${targetId}`);
+            // Small timeout to allow navigation to complete before scrolling
+            setTimeout(() => {
+                const element = document.getElementById(targetId);
+                if (element) {
+                    element.scrollIntoView({ behavior: 'smooth' });
+                } else if (item === 'Home') {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                }
+            }, 100);
+        }
+        setIsOpen(false);
+    };
 
     return (
         <header className="sticky top-0 z-50 glass-panel border-b border-b-[#27353a]/50">
             <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="flex items-center justify-between h-20">
                     {/* Logo */}
-                    <div className="flex items-center gap-4 text-white">
+                    <Link to="/" className="flex items-center gap-4 text-white">
                         <div className="size-8 text-primary">
                             <svg className="w-full h-full" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
                                 <g clipPath="url(#clip0_6_319)">
@@ -20,7 +51,7 @@ const Navbar = () => {
                             </svg>
                         </div>
                         <h2 className="text-white text-xl font-bold tracking-tight uppercase">WIJAYA EXHAUST</h2>
-                    </div>
+                    </Link>
 
                     {/* Desktop Nav */}
                     <nav className="hidden md:flex items-center gap-8">
@@ -28,6 +59,7 @@ const Navbar = () => {
                             <a
                                 key={item}
                                 href={`#${item.toLowerCase()}`}
+                                onClick={(e) => handleNav(e, item)}
                                 className="text-[#9bb3bb] hover:text-primary transition-colors text-sm font-medium uppercase tracking-wide cursor-pointer"
                             >
                                 {item}
@@ -60,6 +92,7 @@ const Navbar = () => {
                             <a
                                 key={item}
                                 href={`#${item.toLowerCase()}`}
+                                onClick={(e) => handleNav(e, item)}
                                 className="text-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium"
                             >
                                 {item}

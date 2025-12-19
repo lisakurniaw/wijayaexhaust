@@ -2,7 +2,7 @@ import React from 'react';
 
 const Stats = () => {
     return (
-        <section className="border-y border-[#27353a] bg-surface-dark/50">
+        <section id="shop" className="border-y border-[#27353a] bg-surface-dark/50">
             <div className="container mx-auto px-4 py-8">
                 <div className="flex flex-wrap justify-center gap-12 md:gap-24 text-center">
                     {[
