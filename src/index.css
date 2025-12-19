@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        background-image: url("https://www.transparenttextures.com/patterns/carbon-fibre.png");
+        background-blend-mode: overlay;
+    }
+}
+
+@layer utilities {
+    .glass-panel {
+        background-color: rgba(24, 40, 46, 0.7);
+        @apply backdrop-blur-md border border-white/5;
+    }
+
+    .glass-panel-hover:hover {
+        @apply border-primary/30;
+        box-shadow: 0 0 15px rgba(6, 188, 249, 0.15);
+    }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0f1e23;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #27353a;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #06bcf9;
+}

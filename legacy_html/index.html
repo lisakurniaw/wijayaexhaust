@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Wijaya Exhaust | Premium Custom Builds</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#06bcf9", /* Electric Blue conserved */
+                        "background-light": "#f5f8f8",
+                        "background-dark": "#0f1e23",
+                        "surface-dark": "#18282e",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                    backgroundImage: {
+                        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        /* Custom Scrollbar for a premium feel */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #0f1e23;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #27353a;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #06bcf9;
+        }
+
+        /* Glassmorphism Utilities */
+        .glass-panel {
+            background: rgba(24, 40, 46, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .glass-panel-hover:hover {
+            border-color: rgba(6, 188, 249, 0.3);
+            box-shadow: 0 0 15px rgba(6, 188, 249, 0.15);
+        }
+    </style>
+</head>
+
+<body
+    class="font-display bg-background-light dark:bg-background-dark text-[#111618] dark:text-white transition-colors duration-300 min-h-screen flex flex-col">
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-50 glass-panel border-b border-b-[#27353a]/50">
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-4 text-white">
+                    <div class="size-8 text-primary">
+                        <svg class="w-full h-full" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                            <g clip-path="url(#clip0_6_319)">
+                                <path
+                                    d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z"
+                                    fill="currentColor"></path>
+                            </g>
+                            <defs>
+                                <clippath id="clip0_6_319">
+                                    <rect fill="white" height="48" width="48"></rect>
+                                </clippath>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h2 class="text-white text-xl font-bold tracking-tight uppercase">WIJAYA EXHAUST</h2>
+                </div>
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex items-center gap-8">
+                    <a class="text-[#9bb3bb] hover:text-primary transition-colors text-sm font-medium uppercase tracking-wide"
+                        href="#">Home</a>
+                    <a class="text-[#9bb3bb] hover:text-primary transition-colors text-sm font-medium uppercase tracking-wide"
+                        href="#">Shop</a>
+                    <a class="text-primary text-sm font-bold uppercase tracking-wide border-b-2 border-primary pb-1"
+                        href="#">Gallery</a>
+                    <a class="text-[#9bb3bb] hover:text-primary transition-colors text-sm font-medium uppercase tracking-wide"
+                        href="#origin">The Origin</a>
+                    <a class="text-[#9bb3bb] hover:text-primary transition-colors text-sm font-medium uppercase tracking-wide"
+                        href="#contact">Contact</a>
+                </nav>
+                <!-- Actions -->
+                <div class="flex items-center gap-4">
+                    <button class="p-2 text-[#9bb3bb] hover:text-white transition-colors">
+                        <span class="material-symbols-outlined">search</span>
+                    </button>
+                    <button class="p-2 text-[#9bb3bb] hover:text-white transition-colors relative">
+                        <span class="material-symbols-outlined">shopping_cart</span>
+                        <span class="absolute top-1 right-0 size-2 bg-primary rounded-full"></span>
+                    </button>
+                    <button
+                        class="hidden sm:flex h-10 px-6 bg-primary/10 hover:bg-primary/20 text-primary border border-primary/30 rounded-lg items-center justify-center text-sm font-bold tracking-wide transition-all duration-300">
+                        INQUIRE
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <!-- Hero Section -->
+        <section class="relative min-h-[60vh] flex items-center justify-center overflow-hidden">
+            <!-- Background Image with Overlay -->
+            <div class="absolute inset-0 z-0">
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-background-dark via-background-dark/80 to-transparent z-10">
+                </div>
+                <div
+                    class="absolute inset-0 bg-gradient-to-r from-background-dark/90 via-transparent to-background-dark/90 z-10">
+                </div>
+                <div class="w-full h-full bg-cover bg-center"
+                    data-alt="Close up of custom motorcycle exhaust pipes with heat discoloration"
+                    style="background-image: url('https://images.unsplash.com/photo-1558981403-c5f9899a28bc?q=80&w=2070&auto=format&fit=crop');">
+                </div>
+            </div>
+            <!-- Content -->
+            <div class="relative z-20 container mx-auto px-4 text-center max-w-4xl pt-10">
+                <div
+                    class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold tracking-[0.1em] mb-6 uppercase">
+                    <span class="size-2 rounded-full bg-primary animate-pulse"></span>
+                    Kalimanah Wetan's Finest
+                </div>
+                <h1
+                    class="text-white text-5xl md:text-7xl font-black leading-[0.9] tracking-[-0.03em] mb-6 drop-shadow-2xl">
+                    FORGED IN <span
+                        class="text-transparent bg-clip-text bg-gradient-to-r from-white to-[#9bb3bb]">SOUND</span>
+                    &amp; <span class="text-primary">STEEL</span>
+                </h1>
+                <p class="text-[#9bb3bb] text-lg md:text-xl font-light max-w-2xl mx-auto leading-relaxed mb-10">
+                    Premium custom exhaust systems from the metal artisans of Purbalingga to the world.
+                </p>
+                <!-- Filter Bar (Floating) -->
+                <div class="glass-panel p-2 rounded-xl inline-flex flex-wrap justify-center gap-2 mx-auto max-w-full">
+                    <button
+                        class="px-6 py-2.5 rounded-lg bg-primary text-background-dark text-sm font-bold shadow-[0_0_15px_rgba(6,188,249,0.4)] transition-all">All
+                        Builds</button>
+                    <button
+                        class="px-6 py-2.5 rounded-lg text-white hover:bg-white/5 hover:text-primary transition-all text-sm font-medium">Sportster</button>
+                    <button
+                        class="px-6 py-2.5 rounded-lg text-white hover:bg-white/5 hover:text-primary transition-all text-sm font-medium">Dyna</button>
+                    <button
+                        class="px-6 py-2.5 rounded-lg text-white hover:bg-white/5 hover:text-primary transition-all text-sm font-medium">Softail</button>
+                    <button
+                        class="px-6 py-2.5 rounded-lg text-white hover:bg-white/5 hover:text-primary transition-all text-sm font-medium">Touring</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="border-y border-[#27353a] bg-surface-dark/50">
+            <div class="container mx-auto px-4 py-8">
+                <div class="flex flex-wrap justify-center gap-12 md:gap-24 text-center">
+                    <div>
+                        <p class="text-3xl font-bold text-white mb-1">5K+</p>
+                        <p class="text-xs uppercase tracking-wider text-[#9bb3bb]">Pipes Built</p>
+                    </div>
+                    <div>
+                        <p class="text-3xl font-bold text-white mb-1">100%</p>
+                        <p class="text-xs uppercase tracking-wider text-[#9bb3bb]">Hand Welded in Indonesia</p>
+                    </div>
+                    <div>
+                        <p class="text-3xl font-bold text-white mb-1">Global</p>
+                        <p class="text-xs uppercase tracking-wider text-[#9bb3bb]">Shipping (DHL/FedEx)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Grid -->
+        <section class="py-20 px-4 bg-background-dark relative">
+            <!-- Background Decoration -->
+            <div
+                class="absolute top-0 left-0 w-full h-[500px] bg-gradient-radial from-primary/5 to-transparent pointer-events-none">
+            </div>
+            <div class="container mx-auto max-w-[1440px]">
+                <div class="flex justify-between items-end mb-10 px-2">
+                    <div>
+                        <h3 class="text-white text-2xl font-bold uppercase tracking-tight">Featured Projects</h3>
+                        <p class="text-[#9bb3bb] text-sm mt-1">Select a build to view detailed specs</p>
+                    </div>
+                    <div class="flex gap-2">
+                        <button
+                            class="size-10 rounded-lg border border-[#27353a] flex items-center justify-center text-white hover:bg-[#27353a] transition-colors">
+                            <span class="material-symbols-outlined">grid_view</span>
+                        </button>
+                        <button
+                            class="size-10 rounded-lg border border-[#27353a] flex items-center justify-center text-[#9bb3bb] hover:bg-[#27353a] transition-colors">
+                            <span class="material-symbols-outlined">view_list</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Masonry-style Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 auto-rows-[400px]">
+                    <!-- Large Featured Item -->
+                    <div
+                        class="group relative overflow-hidden rounded-xl bg-surface-dark lg:col-span-2 lg:row-span-2 glass-panel-hover transition-all duration-500 cursor-pointer">
+                        <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
+                            data-alt="Harley Davidson Softail Low Rider S with custom exhaust"
+                            style="background-image: url('https://images.unsplash.com/photo-1558981806-ec527fa84c3d?q=80&w=2070&auto=format&fit=crop');">
+                        </div>
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent opacity-90 transition-opacity">
+                        </div>
+                        <div
+                            class="absolute top-4 right-4 bg-primary/90 backdrop-blur-md px-4 py-1.5 rounded-full shadow-[0_0_15px_rgba(6,188,249,0.4)]">
+                            <span class="text-xs font-bold text-black uppercase tracking-wider">Flagship Series</span>
+                        </div>
+                        <div
+                            class="absolute bottom-0 left-0 w-full p-8 translate-y-2 group-hover:translate-y-0 transition-transform duration-500">
+                            <div class="flex flex-col gap-3">
+                                <h3 class="text-4xl font-black text-white leading-tight uppercase italic">The Ripper
+                                    <span class="text-primary not-italic">2-into-1</span></h3>
+                                <div class="flex flex-wrap gap-2 mb-2">
+                                    <span
+                                        class="px-2 py-1 rounded text-[10px] font-bold bg-[#27353a] text-white uppercase border border-white/10">Softail
+                                        M8</span>
+                                    <span
+                                        class="px-2 py-1 rounded text-[10px] font-bold bg-[#27353a] text-white uppercase border border-white/10">105dB
+                                        Sound</span>
+                                </div>
+
+                                <!-- Specs Grid -->
+                                <div class="grid grid-cols-2 gap-4 border-t border-white/10 pt-4 mt-2">
+                                    <div>
+                                        <p class="text-[10px] text-[#9bb3bb] uppercase tracking-wider">Material</p>
+                                        <p class="text-sm font-bold text-white">SUS304 Stainless (1.2mm)</p>
+                                    </div>
+                                    <div>
+                                        <p class="text-[10px] text-[#9bb3bb] uppercase tracking-wider">Welding</p>
+                                        <p class="text-sm font-bold text-white">Handmade TIG Argon</p>
+                                    </div>
+                                    <div>
+                                        <p class="text-[10px] text-[#9bb3bb] uppercase tracking-wider">Performance</p>
+                                        <p class="text-sm font-bold text-white">+8HP / +12Nm Torque</p>
+                                    </div>
+                                    <div>
+                                        <p class="text-[10px] text-[#9bb3bb] uppercase tracking-wider">Finish</p>
+                                        <p class="text-sm font-bold text-white">Raw Works / Brushed</p>
+                                    </div>
+                                </div>
+
+                                <button
+                                    class="mt-4 w-full py-3 bg-white/5 hover:bg-primary hover:text-black border border-white/10 text-white text-sm font-bold uppercase tracking-wider transition-all rounded-lg flex items-center justify-center gap-2">
+                                    View Full Specs <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Standard Item 1 -->
+                    <div
+                        class="group relative overflow-hidden rounded-xl bg-surface-dark glass-panel-hover transition-all duration-500 cursor-pointer">
+                        <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                            style="background-image: url('https://images.unsplash.com/photo-1599819811279-d5ad9cccf838?q=80&w=2070&auto=format&fit=crop');">
+                        </div>
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent opacity-80 group-hover:opacity-100 transition-opacity">
+                        </div>
+                        <div class="absolute bottom-0 left-0 w-full p-6">
+                            <h4 class="text-2xl font-bold text-white mb-1 uppercase">Twin Slash <span
+                                    class="text-primary">Cut</span></h4>
+                            <p class="text-[#9bb3bb] text-xs uppercase tracking-wide mb-3">Sportster XL883 / 1200</p>
+                            <ul class="text-xs text-[#d1d5db] space-y-1 border-t border-white/10 pt-2">
+                                <li class="flex justify-between"><span>Material:</span> <span class="font-bold">Full
+                                        Chrome</span></li>
+                                <li class="flex justify-between"><span>Type:</span> <span
+                                        class="font-bold">Slip-On</span></li>
+                                <li class="flex justify-between"><span>Sound:</span> <span class="font-bold">Deep
+                                        Bass</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Standard Item 2 -->
+                    <div
+                        class="group relative overflow-hidden rounded-xl bg-surface-dark glass-panel-hover transition-all duration-500 cursor-pointer">
+                        <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                            style="background-image: url('https://images.unsplash.com/photo-1622176865366-0773d5733076?q=80&w=2071&auto=format&fit=crop');">
+                        </div>
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent opacity-80 group-hover:opacity-100 transition-opacity">
+                        </div>
+                        <div class="absolute bottom-0 left-0 w-full p-6">
+                            <h4 class="text-2xl font-bold text-white mb-1 uppercase">Big Radius <span
+                                    class="text-primary">Pro</span></h4>
+                            <p class="text-[#9bb3bb] text-xs uppercase tracking-wide mb-3">Dyna / Softail</p>
+                            <ul class="text-xs text-[#d1d5db] space-y-1 border-t border-white/10 pt-2">
+                                <li class="flex justify-between"><span>Material:</span> <span class="font-bold">Matte
+                                        Black Coat</span></li>
+                                <li class="flex justify-between"><span>Type:</span> <span class="font-bold">Full
+                                        System</span></li>
+                                <li class="flex justify-between"><span>Sound:</span> <span class="font-bold">Loud &
+                                        Aggressive</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Standard Item 3 (Tall) -->
+                    <div
+                        class="group relative overflow-hidden rounded-xl bg-surface-dark glass-panel-hover transition-all duration-500 cursor-pointer lg:row-span-2">
+                        <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                            style="background-image: url('https://images.unsplash.com/photo-1558981285-6f0c94958bb6?q=80&w=2070&auto=format&fit=crop');">
+                        </div>
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent opacity-80 group-hover:opacity-100 transition-opacity">
+                        </div>
+                        <div class="absolute bottom-0 left-0 w-full p-6">
+                            <h4 class="text-2xl font-bold text-white mb-1 uppercase">Bagger <span
+                                    class="text-primary">King</span></h4>
+                            <p class="text-[#9bb3bb] text-xs uppercase tracking-wide mb-3">Road Glide / Street Glide</p>
+
+                            <div class="space-y-4 border-t border-white/10 pt-4">
+                                <div>
+                                    <p class="text-[10px] text-[#9bb3bb] uppercase">Specs</p>
+                                    <p class="text-sm font-bold text-white">4" Muffler with Billet Cap</p>
+                                </div>
+                                <div>
+                                    <p class="text-[10px] text-[#9bb3bb] uppercase">Finish</p>
+                                    <p class="text-sm font-bold text-white">Triple Plate Chrome</p>
+                                </div>
+                                <div>
+                                    <p class="text-[10px] text-[#9bb3bb] uppercase">Origin</p>
+                                    <p class="text-sm font-bold text-white">Crafted in Purbalingga</p>
+                                </div>
+                            </div>
+
+                            <button
+                                class="mt-6 w-full py-2 bg-primary text-black text-xs font-bold uppercase rounded hover:bg-white transition-colors">
+                                Listen to Sound
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Standard Item 4 -->
+                    <div
+                        class="group relative overflow-hidden rounded-xl bg-surface-dark glass-panel-hover transition-all duration-500 cursor-pointer">
+                        <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                            style="background-image: url('https://images.unsplash.com/photo-1626847037667-42217d84fbb7?q=80&w=2070&auto=format&fit=crop');">
+                        </div>
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent opacity-80 group-hover:opacity-100 transition-opacity">
+                        </div>
+                        <div class="absolute bottom-0 left-0 w-full p-6">
+                            <h4 class="text-2xl font-bold text-white mb-1 uppercase">Fishtail <span
+                                    class="text-primary">Classic</span></h4>
+                            <p class="text-[#9bb3bb] text-xs uppercase tracking-wide mb-3">Heritage / Deluxe</p>
+                            <ul class="text-xs text-[#d1d5db] space-y-1 border-t border-white/10 pt-2">
+                                <li class="flex justify-between"><span>Length:</span> <span class="font-bold">33 / 36 /
+                                        39 Inch</span></li>
+                                <li class="flex justify-between"><span>Style:</span> <span class="font-bold">Cholo
+                                        Style</span></li>
+                                <li class="flex justify-between"><span>Warranty:</span> <span class="font-bold">5 Years
+                                        (Rust)</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Standard Item 5 -->
+                    <div
+                        class="group relative overflow-hidden rounded-xl bg-surface-dark glass-panel-hover transition-all duration-500 cursor-pointer">
+                        <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                            style="background-image: url('https://images.unsplash.com/photo-1542382156909-9ae37b3f56fd?q=80&w=2354&auto=format&fit=crop');">
+                        </div>
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent opacity-80 group-hover:opacity-100 transition-opacity">
+                        </div>
+                        <div class="absolute bottom-0 left-0 w-full p-6">
+                            <h4 class="text-2xl font-bold text-white mb-1 uppercase">Shorty <span
+                                    class="text-primary">Drag</span></h4>
+                            <p class="text-[#9bb3bb] text-xs uppercase tracking-wide mb-3">Breakout / Fatboy</p>
+                            <ul class="text-xs text-[#d1d5db] space-y-1 border-t border-white/10 pt-2">
+                                <li class="flex justify-between"><span>Material:</span> <span class="font-bold">Titanium
+                                        Wrap</span></li>
+                                <li class="flex justify-between"><span>Design:</span> <span class="font-bold">Open
+                                        Pipe</span></li>
+                                <li class="flex justify-between"><span>Weight:</span> <span class="font-bold">Ultra
+                                        Light</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-12 flex justify-center">
+                    <button
+                        class="px-8 py-3 rounded-lg border border-[#27353a] hover:border-primary text-white hover:text-primary transition-all duration-300 text-sm font-bold uppercase tracking-widest bg-surface-dark/50 hover:bg-[#27353a]">
+                        Load More Builds
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Process Section -->
+        <section id="origin" class="py-24 bg-[#0c161a] relative overflow-hidden">
+            <div
+                class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-primary/5 to-transparent pointer-events-none">
+            </div>
+            <div class="container mx-auto px-4 relative z-10">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="w-full md:w-1/2">
+                        <div class="relative rounded-2xl overflow-hidden aspect-video border border-[#27353a] group">
+                            <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors z-10">
+                            </div>
+                            <img class="w-full h-full object-cover"
+                                data-alt="Welder working on metal with sparks flying in dark workshop"
+                                src="https://images.unsplash.com/photo-1565043589221-1a6fd09dc5e6?q=80&w=1974&auto=format&fit=crop" />
+                            <div class="absolute inset-0 flex items-center justify-center z-20">
+                                <button
+                                    class="size-16 rounded-full bg-primary/90 text-background-dark flex items-center justify-center pl-1 hover:scale-110 transition-transform shadow-[0_0_30px_rgba(6,188,249,0.5)]">
+                                    <span class="material-symbols-outlined text-4xl">play_arrow</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <div
+                            class="inline-block px-3 py-1 mb-4 rounded-full bg-[#27353a] border border-primary/20 text-primary text-xs font-bold uppercase tracking-widest">
+                            The Wijaya Way
+                        </div>
+                        <h2 class="text-3xl md:text-4xl font-bold text-white mb-6 uppercase tracking-tight">Precision
+                            Engineering <br>From Kalimanah Wetan</h2>
+                        <div class="space-y-6">
+                            <div class="flex gap-4">
+                                <div
+                                    class="size-12 rounded-lg bg-[#27353a] flex items-center justify-center shrink-0 text-primary">
+                                    <span class="material-symbols-outlined">network_node</span>
+                                </div>
+                                <div>
+                                    <h4 class="text-white text-lg font-bold mb-1">Flow Dynamics</h4>
+                                    <p class="text-[#9bb3bb] text-sm leading-relaxed">Every pipe is mandrel bent in our
+                                        Purbalingga workshop to ensure optimal exhaust flow, increasing horsepower and
+                                        torque.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4">
+                                <div
+                                    class="size-12 rounded-lg bg-[#27353a] flex items-center justify-center shrink-0 text-primary">
+                                    <span class="material-symbols-outlined">graphic_eq</span>
+                                </div>
+                                <div>
+                                    <h4 class="text-white text-lg font-bold mb-1">Acoustic Tuning</h4>
+                                    <p class="text-[#9bb3bb] text-sm leading-relaxed">We don't just make it loud. We
+                                        tune the baffle systems to create a deep, aggressive rumble that defines the
+                                        machine.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4">
+                                <div
+                                    class="size-12 rounded-lg bg-[#27353a] flex items-center justify-center shrink-0 text-primary">
+                                    <span class="material-symbols-outlined">handyman</span>
+                                </div>
+                                <div>
+                                    <h4 class="text-white text-lg font-bold mb-1">TIG Welded</h4>
+                                    <p class="text-[#9bb3bb] text-sm leading-relaxed">Hand-welded by master craftsmen
+                                        using 304 Stainless Steel for maximum durability and heat resistance.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section id="contact" class="py-20 relative bg-background-dark">
+            <div class="container mx-auto px-4">
+                <div class="glass-panel relative rounded-2xl p-10 md:p-16 overflow-hidden border border-primary/20">
+                    <!-- Decorative Background -->
+                    <div
+                        class="absolute inset-0 z-0 opacity-20 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary via-transparent to-transparent">
+                    </div>
+                    <div
+                        class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left">
+                        <div class="max-w-2xl">
+                            <h2 class="text-3xl md:text-5xl font-black text-white mb-4 uppercase tracking-tighter">Ready
+                                to Build Yours?</h2>
+                            <p class="text-[#9bb3bb] text-lg">Customize your own exhaust system today. We ship worldwide
+                                from Indonesia.</p>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-4 shrink-0">
+                            <button
+                                class="px-8 py-4 bg-primary hover:bg-primary/90 text-background-dark font-bold rounded-lg shadow-[0_0_20px_rgba(6,188,249,0.3)] transition-all hover:scale-105 flex items-center justify-center gap-2">
+                                <span class="material-symbols-outlined">build</span>
+                                Start Your Build
+                            </button>
+                            <button
+                                class="px-8 py-4 bg-transparent border border-[#9bb3bb] text-white hover:bg-white/5 hover:border-white font-bold rounded-lg transition-all flex items-center justify-center">
+                                WhatsApp Us
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#0b1215] border-t border-[#27353a] text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center gap-2 mb-6">
+                        <div class="size-6 text-primary">
+                            <svg class="w-full h-full" fill="none" viewbox="0 0 48 48"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z"
+                                    fill="currentColor"></path>
+                            </svg>
+                        </div>
+                        <span class="font-bold text-lg tracking-tight uppercase">WIJAYA EXHAUST</span>
+                    </div>
+                    <p class="text-[#9bb3bb] text-sm leading-relaxed">
+                        Handcrafted performance exhaust systems for Harley-Davidson and Big Bikes. <br>Kalimanah Wetan,
+                        Purbalingga, Indonesia.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold uppercase tracking-wider mb-4 text-sm">Shop</h4>
+                    <ul class="space-y-2 text-[#9bb3bb] text-sm">
+                        <li><a class="hover:text-primary transition-colors" href="#">Sportster</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Dyna</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Softail</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Touring</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold uppercase tracking-wider mb-4 text-sm">Company</h4>
+                    <ul class="space-y-2 text-[#9bb3bb] text-sm">
+                        <li><a class="hover:text-primary transition-colors" href="#">About Us</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Gallery</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Dealers</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold uppercase tracking-wider mb-4 text-sm">Newsletter</h4>
+                    <p class="text-[#9bb3bb] text-sm mb-4">Subscribe for the latest drops and build features.</p>
+                    <div class="flex gap-2">
+                        <input
+                            class="bg-[#18282e] border border-[#27353a] text-white text-sm rounded px-3 py-2 w-full focus:outline-none focus:border-primary"
+                            placeholder="Enter your email" type="email" />
+                        <button
+                            class="bg-primary text-background-dark px-3 py-2 rounded font-bold hover:bg-primary/90 transition-colors">
+                            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="border-t border-[#27353a] pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-[#5f747a]">
+                <p>© 2024 Wijaya Exhaust. Handcrafted in Indonesia.</p>
+                <div class="flex gap-6">
+                    <a class="hover:text-white transition-colors" href="#">Privacy Policy</a>
+                    <a class="hover:text-white transition-colors" href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
