@@ -1,7 +1,33 @@
 import vrodEbayImg from '../assets/vrod_ebay.webp';
 import vrodMuscleImg from '../assets/vrod_muscle.webp';
+import sportsterGoldImg from '../assets/sportster_gold.webp';
 
 export const products = [
+    {
+        id: 8,
+        name: "Sportster Black & Gold 2-Into-2",
+        category: "Sportster",
+        image: sportsterGoldImg,
+        featured: true,
+        specs: {
+            material: "Stainless Steel",
+            finish: "Black / Gold Tip",
+            sound: "Aggressive Rumble",
+            compatibility: "Sportster XL 883/1200 (2004-2022)"
+        },
+        description: "Custom Black & Gold 2-Into-2 Exhaust System. High-performance stainless steel construction with a premium bolt-on design. Delivers a deep, aggressive exhaust note.",
+        compatibilityTable: [
+            { year: "2022", make: "Harley-Davidson", model: "Forty Eight", submodel: "XL1200X" },
+            { year: "2022", make: "Harley-Davidson", model: "Iron 883", submodel: "XL883N" },
+            { year: "2021", make: "Harley-Davidson", model: "Iron 1200", submodel: "XL1200NS" },
+            { year: "2020", make: "Harley-Davidson", model: "Forty Eight", submodel: "XL1200X" },
+            { year: "2019", make: "Harley-Davidson", model: "Sportster 1200 Custom", submodel: "XL1200C" },
+            { year: "2018", make: "Harley-Davidson", model: "Iron 883", submodel: "XL883N" },
+            { year: "2017", make: "Harley-Davidson", model: "SuperLow", submodel: "XL883L" },
+            { year: "2016", make: "Harley-Davidson", model: "Seventy Two", submodel: "XL1200V" },
+            { year: "2004-2015", make: "Harley-Davidson", model: "Sportster Models", submodel: "All XL" }
+        ]
+    },
     {
         id: 1,
         name: "Night Rod Special 2-1",
